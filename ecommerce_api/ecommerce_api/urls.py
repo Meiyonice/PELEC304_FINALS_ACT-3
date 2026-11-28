@@ -154,7 +154,7 @@ def home(request):
 
                 <p class="description">
                     Explore a collection of art materials and creative
-                    essentials through our product API.
+                    essentials through my product API.
                 </p>
 
                 <div class="buttons">
